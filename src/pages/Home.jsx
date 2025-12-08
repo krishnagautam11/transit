@@ -7,7 +7,10 @@ export const Home = () => {
 
             {/* <div className="hero-spacer"></div> */}
 
-           
+            <div className="home">
+                <h3>span</h3>
+            </div>
+
 
         </div>
     )

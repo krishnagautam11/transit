@@ -106,8 +106,9 @@ export const Header = () => {
 
     return (
         <header
-            className={`fixed w-full z-50 transition-all duration-300 shadow-md header ${isScrolled ? "header--scrolled" : "header--default"
-                }`}
+            className={`fixed w-full z-50 transition-all duration-300 shadow-md header 
+  ${isScrolled ? "header--scrolled" : "header--default"} 
+  ${isMenuOpen ? "mobile-blur" : ""}`}
         >
             <nav className="custom-container flex justify-between items-center desktop-navbar">
 
@@ -153,7 +154,7 @@ export const Header = () => {
                 <div className="lg:hidden mobile-nav">
                     <NavLink to="/" className="text-2xl font-bold">
                         {/* <h3>High<span>Tech</span></h3> */}
-                        <img src={logo} alt=""  className="mobile-logo"/>
+                        <img src={logo} alt="" className="mobile-logo" />
                     </NavLink>
 
                     <button
