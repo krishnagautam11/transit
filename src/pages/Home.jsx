@@ -1,4 +1,9 @@
+import { AboutCard } from "../components/AboutCard/AboutCard"
+import { Clients } from "../components/Clients/Clients"
+import { HomeCta } from "../components/CtaBanner/HomeCta"
 import { HeroCard } from "../components/HeroCard/HeroCard"
+import { Solutions } from "../components/Solutions/Solutions"
+import { Testimonial } from "../components/Testimonial/Testimonial"
 
 export const Home = () => {
     return (
@@ -7,9 +12,12 @@ export const Home = () => {
 
             {/* <div className="hero-spacer"></div> */}
 
-            <div className="home">
-                <h3>span</h3>
-            </div>
+
+            <AboutCard />
+            <Clients />
+            <Solutions />
+            <Testimonial/>
+            <HomeCta/>
 
 
         </div>
