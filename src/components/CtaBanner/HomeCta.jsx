@@ -22,22 +22,22 @@ export const HomeCta = () => {
                     <div className="home-cta-counter flex flex-col 576:flex-row justify-center items-center text-center">
                         <div className="cta-counter flex flex-col gap-2">
                             <h2>200,000+</h2>
-                            <p>MSC Group employees</p>
+                            <p>Employees</p>
                         </div>
 
                         <div className="cta-counter flex flex-col gap-2">
                             <h2>900</h2>
-                            <p>vessels</p>
+                            <p>Vessels</p>
                         </div>
 
                         <div className="cta-counter flex flex-col gap-2">
                             <h2>27</h2>
-                            <p>million TEUs carried annually</p>
+                            <p>Million TEUs carried annually</p>
                         </div>
 
                         <div className="cta-counter flex flex-col gap-2">
                             <h2>700</h2>
-                            <p>offices</p>
+                            <p>Offices</p>
                         </div>
                     </div>
                 </div>

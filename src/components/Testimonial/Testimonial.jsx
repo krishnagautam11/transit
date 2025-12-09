@@ -8,21 +8,19 @@ import testimonial1 from '../../images/testimonial1.jpg';
 import testimonial2 from '../../images/testimonial2.jpg';
 import testimonial3 from '../../images/testimonial3.jpg';
 import testimonial4 from '../../images/testimonial4.jpg';
-// import useFadeOnScroll from "../ScrollAnimation/useFadeOnScroll"
 
 export const Testimonial = () => {
 
-    // useFadeOnScroll();
 
     return (
         <div className="testimonial-section">
             <div className="testimonial-content">
-                <div className="testimonial-title text-center scroll-animate" data-anim="fade-in" data-delay="0.3s">
+                <div className="testimonial-title text-center " data-anim="fade-in" data-delay="0.3s">
                     <h5 className="cards-h5">Our testimonial</h5>
                     <h2 className="cards-h2 pb-5">Our Client Saying!</h2>
                 </div>
 
-                <div className="testimonial-slider custom-container sm:pt-8 mt-8 991:pt-0 scroll-animate" data-anim="fade-in" data-delay="0.3s">
+                <div className="testimonial-slider custom-container sm:pt-8 mt-8 991:pt-0 " data-anim="fade-in" data-delay="0.3s">
 
                     <Splide
                         aria-label="testimonial Images"
@@ -46,7 +44,7 @@ export const Testimonial = () => {
                                 },
                                 1024: {
                                     perPage: 3,
-
+                                    gap: 20,
 
                                 },
 
@@ -87,7 +85,7 @@ export const Testimonial = () => {
 
                                     <div className="testimonial-splide-text flex flex-col ms-1 justify-center">
                                         <h5 className='cards-h4'>Tobby Maguire</h5>
-                                        <p className='cards-p mt-1'> Taj Hotel - Owner</p>
+                                        <p className='cards-p mt-1'> Levis - CEO</p>
                                         <div className="testimonial-ratings flex gap-1 mt-5">
                                             <FontAwesomeIcon icon={faStar} className='testimonial-rating' />
                                             <FontAwesomeIcon icon={faStar} className='testimonial-rating' />
@@ -113,7 +111,7 @@ export const Testimonial = () => {
 
                                     <div className="testimonial-splide-text flex flex-col ms-1 justify-center">
                                         <h5 className='cards-h4'>Swalina Surnain</h5>
-                                        <p className='cards-p mt-1'>Barista Cafe - Owner</p>
+                                        <p className='cards-p mt-1'>CocaCola - Owner</p>
                                         <div className="testimonial-ratings flex gap-1 mt-5">
                                             <FontAwesomeIcon icon={faStar} className='testimonial-rating' />
                                             <FontAwesomeIcon icon={faStar} className='testimonial-rating' />
@@ -139,7 +137,7 @@ export const Testimonial = () => {
 
                                     <div className="testimonial-splide-text flex flex-col ms-1 justify-center">
                                         <h5 className='cards-h4'>Milind Soman</h5>
-                                        <p className='cards-p mt-1'>Paytm CEO</p>
+                                        <p className='cards-p mt-1'>Sony - CEO</p>
                                         <div className="testimonial-ratings flex gap-1 mt-5">
                                             <FontAwesomeIcon icon={faStar} className='testimonial-rating' />
                                             <FontAwesomeIcon icon={faStar} className='testimonial-rating' />
@@ -164,8 +162,8 @@ export const Testimonial = () => {
                                     </div>
 
                                     <div className="testimonial-splide-text flex flex-col ms-1 justify-center">
-                                        <h5 className='cards-h4'>Lopa Levis</h5>
-                                        <p className='cards-p mt-1'>Levis Fashion - Owner</p>
+                                        <h5 className='cards-h4'>Lopa Nivia</h5>
+                                        <p className='cards-p mt-1'>Nivia - Owner</p>
                                         <div className="testimonial-ratings flex gap-1 mt-5">
                                             <FontAwesomeIcon icon={faStar} className='testimonial-rating' />
                                             <FontAwesomeIcon icon={faStar} className='testimonial-rating' />

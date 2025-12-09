@@ -5,7 +5,7 @@ import heroData from "../../data/hero.json";
 
 export const HeroCard = () => {
 
-    const counterRef = useRef(null);
+   const counterRef = useRef(null);
 
     useEffect(() => {
         const el = counterRef.current;

@@ -19,8 +19,12 @@
     --lightPink: #f75c69;
     --black: #000000;
     --lightBlack: #222221;
+    --darkBlue: #080a22de;
+    --red: #ff0000;
+    --green: #008000;
     --white: #ffffff;
-    --lightWhite:#ebebe9;
+    --lightWhite: #ebebe9;
+    --lightShadeWhite:#ebebe991;
 
 }
 
@@ -60,9 +64,10 @@ a {
 
 
 
-.header--scrolled .desktop-nav .nav-links a:hover{
-     color: var(--orange);
-  }
+.nav-links a:hover,
+.header--scrolled .desktop-nav .nav-links a:hover, .contact-details a {
+    color: var(--orange);
+}
 
 h1,
 h2 {
@@ -157,12 +162,12 @@ p {
     background-color: var(--white);
 }
 
-.secondary-button .rightArrow{
+.secondary-button .rightArrow {
     transition: all 0.4s ease;
 }
 
 
-.secondary-button:hover .rightArrow{
+.secondary-button:hover .rightArrow {
     transform: translateX(4px);
 }
 
@@ -177,5 +182,10 @@ textarea,
 .drop-area {
     padding: 10px;
     /* border-radius: 5px; */
-    border: 1px solid var(--black);
+    border: 2px solid var(--black);
+}
+
+input:focus-visible, input:focus, textarea:focus, textarea:focus-visible, input.form-control.phone-input:focus, input.form-control.phone-input:focus-visible{
+    outline: 0;
+    border: 2px solid var(--lightOrange)!important;
 }
