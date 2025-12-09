@@ -4,6 +4,7 @@ import { HomeCta } from "../components/CtaBanner/HomeCta"
 import { HeroCard } from "../components/HeroCard/HeroCard"
 import { Solutions } from "../components/Solutions/Solutions"
 import { Testimonial } from "../components/Testimonial/Testimonial"
+// import {Footer} from "../components/Footer/Footer"
 
 export const Home = () => {
     return (
@@ -18,6 +19,8 @@ export const Home = () => {
             <Solutions />
             <Testimonial/>
             <HomeCta/>
+
+           {/* <Footer/> */}
 
 
         </div>

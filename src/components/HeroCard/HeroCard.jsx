@@ -52,7 +52,7 @@ export const HeroCard = () => {
                     {heroData.description}
                 </p>
 
-                <div className="home-heroCard-subtitle flex gap-3 mt-4">
+                <div className="home-heroCard-subtitle flex flex-col 576:flex-row items-center gap-3 mt-4">
 
                     <Button className="primary-button" text={heroData.buttonText} />
 

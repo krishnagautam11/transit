@@ -19,7 +19,7 @@ export const HomeCta = () => {
                         </div>
                     </div>
 
-                    <div className="home-cta-counter flex flex-col lg:flex-row justify-center items-center text-center">
+                    <div className="home-cta-counter flex flex-col 576:flex-row justify-center items-center text-center">
                         <div className="cta-counter flex flex-col gap-2">
                             <h2>200,000+</h2>
                             <p>MSC Group employees</p>
